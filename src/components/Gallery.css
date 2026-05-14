@@ -1,0 +1,114 @@
+.gallery {
+  padding: 40px 40px 60px;
+  max-width: 1100px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.gallery-heading {
+  font-family: Georgia, serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a3a6b;
+  margin: 0 0 6px;
+  text-align: center;
+}
+
+.gallery-subheading {
+  text-align: center;
+  font-size: 14px;
+  color: #888;
+  margin: 0 0 36px;
+  font-style: italic;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 32px;
+  justify-items: center;
+}
+
+/* ─── Individual gallery item ───────────────────────────────────────────── */
+.gallery-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.gallery-item__meta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.gallery-item__name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a1a2e;
+  font-family: Georgia, serif;
+}
+
+.gallery-item__category {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #c9a84c;
+  font-weight: 600;
+}
+
+.gallery-item__delete {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(180, 40, 40, 0.85);
+  color: #fff;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.15s;
+  padding: 0;
+}
+
+.gallery-item:hover .gallery-item__delete {
+  opacity: 1;
+}
+
+/* ─── Empty state ───────────────────────────────────────────────────────── */
+.gallery-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.gallery-empty__title {
+  font-family: Georgia, serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a3a6b;
+  margin: 0;
+}
+
+.gallery-empty__sub {
+  font-size: 15px;
+  color: #888;
+  margin: 0;
+  max-width: 380px;
+  line-height: 1.6;
+}

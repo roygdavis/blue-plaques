@@ -1,0 +1,200 @@
+/* ─── Form layout ───────────────────────────────────────────────────────── */
+.form-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+  padding: 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 860px) {
+  .form-layout {
+    grid-template-columns: 1fr;
+    padding: 24px 16px;
+    gap: 32px;
+  }
+}
+
+/* ─── Form card ─────────────────────────────────────────────────────────── */
+.plaque-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-heading {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--plaque-navy, #1a3a6b);
+  margin: 0 0 4px;
+  letter-spacing: 0.02em;
+}
+
+/* ─── Fields ────────────────────────────────────────────────────────────── */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.field__label {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #555;
+}
+
+.field__input {
+  padding: 10px 12px;
+  border: 1.5px solid #d0cdd5;
+  border-radius: 6px;
+  font-size: 15px;
+  color: #1a1a2e;
+  background: #fafaf8;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  font-family: inherit;
+}
+
+.field__input:focus {
+  outline: none;
+  border-color: #1a3a6b;
+  box-shadow: 0 0 0 3px rgba(26, 58, 107, 0.15);
+}
+
+/* Remove number input spinners for cleaner year fields */
+.field__input[type='number']::-webkit-inner-spin-button,
+.field__input[type='number']::-webkit-outer-spin-button { -webkit-appearance: none; }
+.field__input[type='number'] { -moz-appearance: textfield; }
+
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+/* ─── Category pills ────────────────────────────────────────────────────── */
+.category-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.pill {
+  padding: 5px 14px;
+  border-radius: 20px;
+  border: 1.5px solid #c9a84c;
+  background: transparent;
+  color: #5a4a2a;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.pill:hover {
+  background: rgba(201, 168, 76, 0.15);
+}
+
+.pill--active {
+  background: #c9a84c;
+  color: #fff;
+}
+
+/* ─── Template radio list ───────────────────────────────────────────────── */
+.template-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 340px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.template-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1.5px solid #e0ddd8;
+  background: #fafaf8;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #2a2a3a;
+}
+
+.template-option input[type='radio'] {
+  margin-top: 3px;
+  flex-shrink: 0;
+  accent-color: #1a3a6b;
+}
+
+.template-option--selected {
+  border-color: #1a3a6b;
+  background: rgba(26, 58, 107, 0.06);
+}
+
+.template-option__suffix {
+  color: #6b5a2a;
+  font-style: italic;
+}
+
+/* ─── Submit button ─────────────────────────────────────────────────────── */
+.submit-btn {
+  padding: 14px 24px;
+  background: #1a3a6b;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  font-family: Georgia, serif;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background: #163060;
+  transform: translateY(-1px);
+}
+
+.submit-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.submit-btn--success {
+  background: #2a7a4a !important;
+}
+
+/* ─── Preview column ────────────────────────────────────────────────────── */
+.form-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  position: sticky;
+  top: 32px;
+}
+
+.form-preview__label {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #888;
+  margin: 0;
+}
