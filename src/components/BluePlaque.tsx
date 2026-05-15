@@ -36,7 +36,7 @@ export function BluePlaque({ plaque, size = 'full' }: BluePlaqueProps) {
             />
             <path
               id="bottom-arc"
-              d="M 38,122 A 72,72 0 0,0 162,122"
+              d="M 38,142 A 72,72 0 0,0 162,142"
             />
           </defs>
           <text className="plaque__arc-text plaque__arc-text--top">
